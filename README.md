@@ -1,6 +1,6 @@
 # 👋 Hola, soy Cristopher Gómez
 
-🚀 **Ingeniero de Software Fullstack** con más de 3 años de experiencia desarrollando aplicaciones web y móviles usando **Laravel**, **NestJS**, **React**, **Angular** y **.NET (C#)**.  
+🚀 **Ingeniero de Software Fullstack** con más de 3 años de experiencia desarrollando aplicaciones web y móviles usando **Laravel**, **NestJS**, **React**, **Angular** y **Java**.  
 Me apasiona diseñar **arquitecturas escalables**, **seguras** y enfocadas en el **usuario y el negocio**. Creo en el código limpio, las buenas prácticas y el aprendizaje continuo.
 
 ---
@@ -18,7 +18,7 @@ Me apasiona diseñar **arquitecturas escalables**, **seguras** y enfocadas en el
   Módulos de autenticación, gestión de trámites y subida segura de documentos jurídicos. Backend en **NestJS**, frontend en **React**.  
 - 🧩 **SaaS multi-tenant en Laravel + PostgreSQL**  
   Separación de datos por cliente, autenticación segura y despliegue en **Railway**.  
-- ⚙️ **Microservicios y APIs seguras con NestJS**  
+- ⚙️ **APIs seguras con NestJS**  
   Integración de APIs externas, validación robusta y manejo avanzado de JWT.
 
 ---
@@ -31,8 +31,8 @@ Disfruto aprender, experimentar con nuevas tecnologías y aportar a proyectos qu
 
 ### 📫 Conecta conmigo
 - 🌐 [GitHub](https://github.com/cristopher-gomez-m)
-- 💼 [LinkedIn](https://www.linkedin.com/in/cristopher-gomez-m/) *(si tienes perfil)*
-- ✉️ **cristopher.gomez@example.com** *(cambia por tu correo real)*
+- 💼 [LinkedIn](https://www.linkedin.com/in/cristopher-gomez/)
+- ✉️ **cristopher.gomezmartillo@gmail.com**
 
 ---
 
